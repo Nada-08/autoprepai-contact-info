@@ -8,7 +8,7 @@ const team = [
   { name: 'Nada Gamal', url: 'https://www.linkedin.com/in/nada-gamal8/' },
   { name: 'Zinab Mohamed', url: 'https://www.linkedin.com/in/zinab-elamir/' },
   { name: 'Maryam Hossam', url: 'https://www.linkedin.com/in/maryam-hossam/' },
-  { name: 'Hassan Elkersh', url: 'https://www.linkedin.com/in/hassan-elkersh-4205931a6/' },
+  { name: 'Hassan Sherif', url: 'https://www.linkedin.com/in/hassan-elkersh-4205931a6/' },
   { name: 'Mahmoud Ayman', url: 'https://www.linkedin.com/in/mahmoudsebeai/' },
 ]
 
