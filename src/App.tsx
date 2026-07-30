@@ -6,10 +6,10 @@ import linkedinIcon from '../assets/linkedin.avif'
 
 const team = [
   { name: 'Nada Gamal', url: 'https://www.linkedin.com/in/nada-gamal8/' },
-  { name: 'Zinab Elamir', url: 'https://www.linkedin.com/in/zinab-elamir/' },
+  { name: 'Zinab Mohamed', url: 'https://www.linkedin.com/in/zinab-elamir/' },
   { name: 'Maryam Hossam', url: 'https://www.linkedin.com/in/maryam-hossam/' },
   { name: 'Hassan Elkersh', url: 'https://www.linkedin.com/in/hassan-elkersh-4205931a6/' },
-  { name: 'Mahmoud Sebeai', url: 'https://www.linkedin.com/in/mahmoudsebeai/' },
+  { name: 'Mahmoud Ayman', url: 'https://www.linkedin.com/in/mahmoudsebeai/' },
 ]
 
 const enter = { hidden: { opacity: 0, y: 18 }, show: { opacity: 1, y: 0 } }
