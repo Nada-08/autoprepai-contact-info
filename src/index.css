@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base { * { @apply border-slate-200; } body { @apply m-0 min-w-[320px] bg-white font-sans antialiased; } }
+
+.hero { background: linear-gradient(145deg, #f3fcfc 0%, #fff 48%, #f2fbfc 100%); }
+.hero::before { content: ''; position: absolute; top: -14rem; left: 50%; width: 42rem; height: 34rem; transform: translateX(-50%); border-radius: 999px; background: radial-gradient(circle, rgba(0,151,151,.16), rgba(14,127,157,.07) 42%, transparent 70%); filter: blur(10px); }
+.resource-card { background: linear-gradient(112deg, #0e7f9d, #009797 68%, #08a8a0); position: relative; overflow: hidden; transition: box-shadow .3s ease; } .resource-card::after { content: ''; position: absolute; width: 13rem; height: 13rem; right: -5rem; top: -8rem; border: 1px solid rgba(255,255,255,.23); border-radius: 50%; box-shadow: 0 0 0 25px rgba(255,255,255,.06), 0 0 0 55px rgba(255,255,255,.04); }
+.team-card { display: flex; align-items: center; gap: 1rem; border: 1px solid #dff2f2; border-radius: 1.15rem; background: rgba(255,255,255,.82); padding: 1rem; box-shadow: 0 10px 25px -22px rgba(14,127,157,.5); transition: border-color .25s, box-shadow .25s; } .team-card:hover { border-color: rgba(0,151,151,.38); box-shadow: 0 14px 28px -20px rgba(14,127,157,.45); }
+.eyebrow { color: #009797; font-size: .68rem; font-weight: 800; letter-spacing: .16em; }
+.network { position: absolute; inset: 0; pointer-events: none; overflow: hidden; opacity: .6; } .node { position: absolute; width: .5rem; height: .5rem; border-radius: 999px; background: #009797; box-shadow: 0 0 0 6px rgba(0,151,151,.08); animation: pulse 3s ease-in-out infinite; } .n1 { left: 13%; top: 25%; } .n2 { left: 23%; top: 43%; animation-delay: -.8s; } .n3 { right: 14%; top: 21%; animation-delay: -1.5s; } .n4 { right: 24%; top: 56%; animation-delay: -2.2s; } .n5 { left: 8%; top: 75%; animation-delay: -1.2s; } .line { position: absolute; height: 1px; transform-origin: left; background: linear-gradient(90deg, rgba(0,151,151,.35), transparent); } .l1 { left: 13%; top: 26%; width: 13%; transform: rotate(25deg); } .l2 { right: 14%; top: 22%; width: 14%; transform: rotate(118deg); } .l3 { left: 8%; top: 75%; width: 10%; transform: rotate(-65deg); }
+@keyframes pulse { 50% { transform: scale(1.45); opacity: .55; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
